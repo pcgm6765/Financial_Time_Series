@@ -1,0 +1,287 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="837" dy="734" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="Percentage Change" vertex="1">
+          <mxGeometry height="60" width="130" x="284" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-2" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="Log Return" vertex="1">
+          <mxGeometry height="60" width="100" x="440" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="Absolute Different" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-0" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="240" as="sourcePoint" />
+            <mxPoint x="260" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-7" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-0" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="220" />
+              <mxPoint x="200" y="220" />
+            </Array>
+            <mxPoint x="200" y="240" as="sourcePoint" />
+            <mxPoint x="250" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-0" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="220" />
+              <mxPoint x="490" y="220" />
+            </Array>
+            <mxPoint x="300" y="340" as="sourcePoint" />
+            <mxPoint x="350" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-9" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=25;" value="" vertex="1">
+          <mxGeometry height="290" width="440" x="120" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-10" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Change Over Time" vertex="1">
+          <mxGeometry height="30" width="120" x="120" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="620" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-12" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="Resampling" vertex="1">
+          <mxGeometry height="50" width="100" x="620" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-13" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-11" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="730" y="370" as="sourcePoint" />
+            <mxPoint x="780" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-14" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=25;" value="" vertex="1">
+          <mxGeometry height="290" width="140" x="600" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-15" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Resampling" vertex="1">
+          <mxGeometry height="30" width="70" x="600" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-16" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="160" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-17" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="Rolling Statistics" vertex="1">
+          <mxGeometry height="60" width="100" x="160" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-18" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-16" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="600" as="sourcePoint" />
+            <mxPoint x="390" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-19" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;opacity=25;" value="" vertex="1">
+          <mxGeometry height="250" width="140" x="140" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-20" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Rolling Statistics" vertex="1">
+          <mxGeometry height="30" width="110" x="140" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-21" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="450" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-22" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="設定移動視窗" vertex="1">
+          <mxGeometry height="60" width="100" x="450" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-23" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-21" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="590" as="sourcePoint" />
+            <mxPoint x="450" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-24" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="判斷格子計數是否大於總格子數" vertex="1">
+          <mxGeometry height="100" width="100" x="450" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-25" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-22" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-30" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="820" as="sourcePoint" />
+            <mxPoint x="500" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-26" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="計算該格之移動平均" vertex="1">
+          <mxGeometry height="60" width="100" x="450" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-27" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-24" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-26" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="1010" as="sourcePoint" />
+            <mxPoint x="310" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-28" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="30" x="500" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-29" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-34" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="SsoweJa_xhprKqAR_4Zi-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1180" />
+              <mxPoint x="400" y="1180" />
+              <mxPoint x="400" y="880" />
+            </Array>
+            <mxPoint x="500" y="1120" as="sourcePoint" />
+            <mxPoint x="400" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-30" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="初始化格子計數" vertex="1">
+          <mxGeometry height="50" width="100" x="450" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-31" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-30" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="SsoweJa_xhprKqAR_4Zi-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="910" as="sourcePoint" />
+            <mxPoint x="450" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-32" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="結束" vertex="1">
+          <mxGeometry height="60" width="100" x="610" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-33" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-24" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="SsoweJa_xhprKqAR_4Zi-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="920" as="sourcePoint" />
+            <mxPoint x="510" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-34" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="更新格子計數" vertex="1">
+          <mxGeometry height="60" width="100" x="450" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-35" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-26" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="1040" as="sourcePoint" />
+            <mxPoint x="510" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-36" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="40" x="550" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-37" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;opacity=25;" value="" vertex="1">
+          <mxGeometry height="750" width="350" x="380" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-38" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Manual Simple moving Average" vertex="1">
+          <mxGeometry height="30" width="190" x="380" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-39" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="計算長期移動平均" vertex="1">
+          <mxGeometry height="60" width="100" x="860" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-40" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="860" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-41" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-40" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-39" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="200" as="sourcePoint" />
+            <mxPoint x="850" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-42" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="計算短期移動平均" vertex="1">
+          <mxGeometry height="60" width="100" x="860" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-43" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-39" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="330" as="sourcePoint" />
+            <mxPoint x="850" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-44" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="判斷短期移動平均是否大於長期移動平均" vertex="1">
+          <mxGeometry height="100" width="100" x="860" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-45" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-42" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="SsoweJa_xhprKqAR_4Zi-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="490" as="sourcePoint" />
+            <mxPoint x="1010" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-46" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="釋出買進訊號" vertex="1">
+          <mxGeometry height="60" width="100" x="860" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-47" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-44" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="SsoweJa_xhprKqAR_4Zi-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="690" as="sourcePoint" />
+            <mxPoint x="1010" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-48" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="40" x="870" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-49" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="釋出賣出訊號" vertex="1">
+          <mxGeometry height="60" width="100" x="1010" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-50" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-44" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="SsoweJa_xhprKqAR_4Zi-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="560" />
+            </Array>
+            <mxPoint x="1190" y="690" as="sourcePoint" />
+            <mxPoint x="1240" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-51" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="40" x="960" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-52" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;opacity=25;" value="" vertex="1">
+          <mxGeometry height="710" width="290" x="840" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-53" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Simple Technical Analysis" vertex="1">
+          <mxGeometry height="30" width="160" x="840" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-54" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="1290" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-55" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="對數收益率觀察波動叢集" vertex="1">
+          <mxGeometry height="60" width="100" x="1290" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-56" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-54" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-55" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1330" y="280" as="sourcePoint" />
+            <mxPoint x="1380" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-57" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="最小平方法分析" vertex="1">
+          <mxGeometry height="60" width="100" x="1290" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-58" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-55" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-57" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1330" y="400" as="sourcePoint" />
+            <mxPoint x="1380" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-59" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-57" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-60" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1330" y="400" as="sourcePoint" />
+            <mxPoint x="1340" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-60" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="相關性分析" vertex="1">
+          <mxGeometry height="55" width="100" x="1290" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-61" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=25;" value="" vertex="1">
+          <mxGeometry height="480" width="140" x="1270" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-62" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Correlation Analysis" vertex="1">
+          <mxGeometry height="30" width="120" x="1270" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-63" parent="WIyWlLk6GJQsqaUBKTNV-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Data Import" vertex="1">
+          <mxGeometry height="60" width="100" x="1290" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-64" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="重新取樣" vertex="1">
+          <mxGeometry height="60" width="100" x="1290" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-65" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="SsoweJa_xhprKqAR_4Zi-63" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SsoweJa_xhprKqAR_4Zi-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1410" y="720" as="sourcePoint" />
+            <mxPoint x="1460" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-66" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=25;" value="" vertex="1">
+          <mxGeometry height="240" width="140" x="1270" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="SsoweJa_xhprKqAR_4Zi-67" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="High -Frequency Data&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="1270" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
